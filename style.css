@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5fa;
+    color: #263238;
+    margin: 0;
+    padding: 30px 16px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #234b80;
+}
+
+.intro {
+    text-align: center;
+    color: #607080;
+}
+
+section {
+    margin-top: 28px;
+}
+
+h2 {
+    color: #234b80;
+    margin-bottom: 12px;
+}
+
+select {
+    display: block;
+    width: 100%;
+    max-width: 260px;
+    padding: 11px;
+    margin-top: 8px;
+    border: 1px solid #b8c5d4;
+    border-radius: 6px;
+    background: white;
+    font-size: 16px;
+}
+
+.student {
+    padding: 14px;
+    margin: 10px 0;
+    background: #edf3fa;
+    border-left: 4px solid #3975b9;
+    border-radius: 6px;
+    line-height: 1.7;
+}
+
+#courseStudents,
+#totalCount {
+    padding: 12px;
+    background: #f5f8fc;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
